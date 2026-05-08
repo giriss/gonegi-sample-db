@@ -1,0 +1,31 @@
+{
+  "featured-cars": [
+    {
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuC0PD4Tp6lOc1eqPrOCI6zTvojyx5WLsD4R5ZUApJf_z9stZHFKA-qlJjiCRBIzeKgluL051Agb76_5S371ymAmKKcl3NRHPPX05nLYaAXL_g_C3t-Yd9diOeS2UcFftB9relEPk84ISRiUrtPo2gJXcrQck5d8efBLT6xT7lOxhcd-xuvJvTuyIyCEsLBwCJnL_PHlkta7gyKQMghzK5Av6pcAdI5WW1gEXAj3jf-wOTvQ0nAcJ-o8XPGP_2GkxBVhnU4LLVJPYRI",
+      "title": "Kia Sportage",
+      "description": "Automatic • SUV",
+      "price": "2,500",
+      "seats": 5,
+      "transmission": "Automatic",
+      "ac": true
+    },
+    {
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDcopdZJFoQDuTLP7AIcRWCee1ENivv2SgGOXY3zKd-8h9izSRV3vqMa2DXXGIvFajh6BrDP5lNcGqqiA0zxnTKAzP1ExSmm583sbKHynEyNPPXiPQRAtW6-ieyNWzQamAXOQ4h80sxTS8Lxx-CJH9m0UB5RniWmzry9f9rx0zXONorwj1nWrM08NwNwpbmTQqG1MoKwWB1r88ONuIayqPbD_92-eYBsC6K2n-wsMiQYNU9WGFSWE59i3hRdmc5dcswk3JPUIDlZ7E",
+      "title": "Suzuki Swift",
+      "description": "Automatic • Hatchback",
+      "price": "1,200",
+      "seats": 5,
+      "transmission": "Automatic",
+      "ac": true
+    },
+    {
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD6hOjdchA7Y6wYgCYb4bXqh-L5BkJIGxec22qUFLAcGVpGMb4iYUsj9o4F3wJ10LHJXKDytSJ_c5VV2gLPVorlsgb3dG-XLz4X6DySZa-9AQHqHHuuXXjo4dA8uqohgRIDPby4whIg0PkPaOjfuujYLIvBVc6EBPGkwVzI80PrxjxMDlLLaI-7We_y3InUB2Bqi8cmkm-Yui2zvbjxsjI46eZiYba8EP5FvwjnNYN_Ex5K2qklMAE-rqhsAE1LV2m6SkXtbaPiECI",
+      "title": "Hyundai i10",
+      "description": "Manual • Compact",
+      "price": "1,000",
+      "seats": 4,
+      "transmission": "Manual",
+      "ac": true
+    }
+  ]
+}
